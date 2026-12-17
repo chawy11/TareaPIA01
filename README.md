@@ -2,7 +2,9 @@
 
 Tarea para PIA del curso de especialización de IA y Big Data
 
-¿Qué te pedimos que hagas?
-Apartado 1: Crear cuenta en GitHub y crear "Hola Mundo"
+## Pasos realizados
 
-Accede a la página web de GitHub y sigue los pasos para registrarte y crearte una cuenta. Cuando se te pida que especifiques si eres alumno o profesor, pulsa en la opción que aparece en la parte inferior de la pantalla "skip personalization". Tras concluir el proceso de registro, crea tu primer repositorio, incluyendo, de momento, un archivo Readme en el que añadas, con lenguaje de marcación, una breve explicación de la tarea, y un archivo sencillo "Hola Mundo" en el lenguaje de programación Python. 
+1. **Crear una cuenta de Github.
+2. **Crear un repositorio con archivo "Readme" en el que se haya escrito una breve descripción
+3. **Crear un archivo "Hola Mundo" en Python
+
